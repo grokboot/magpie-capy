@@ -19,13 +19,14 @@ Capy 任务平台桥（不是模型提供方）。在 Magpie 中配置 Capy 组�
 
 ## 安装与升级
 
-首选官方 CLI 的 GitHub 规格安装：
+本开发分支（0.3.0 预览）安装：
 
 ```bash
-magpie plugin add github:grokboot/magpie-capy
+git clone --branch feat/capy-bridge-0.3.0 https://github.com/grokboot/magpie-capy
+magpie plugin add ./magpie-capy
 ```
 
-桌面版：**插件 → 添加插件 → GitHub**，填入 `grokboot/magpie-capy`。发布归档顶层文件夹固定为 `magpie-capy/`：
+合并到 `main` 后可使用 `magpie plugin add github:grokboot/magpie-capy`。桌面版：**插件 → 添加插件 → 文件夹**，选择克隆目录；或添加 GitHub 仓库。发布归档顶层文件夹固定为 `magpie-capy/`：
 
 ```bash
 tar -xzf magpie-capy-0.3.0.tgz
